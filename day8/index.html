@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>day7</title>
+</head>
+<body>
+
+    <!-- <form>
+        <label for="username" >username:</label><br><br>
+        <input type="text"    name="username" id="username"required minlength="3" maxlength="6"><br><br>
+         <label for="age">age</label><br><br>
+         <input type="number"  id="age" required min="18" max32="25"><br><br>
+        <label for="email" >email:</label><br><br>
+        <input type="email" id="email"required><br><br>
+
+        <label for="password" >password:</label><br><br>
+        <input type="password" id="password"  required><br><br>
+
+        <button>submit</button>
+
+    </form><br><br><br><br><br> -->
+
+
+    <!-- regular expression -->
+    <form>
+        <label for="username"> username</label><br><br>
+        <input type="text" placeholder="enter you name" id="username" required pattern="[A-Z, a-z, 0-9]+" title="uppercase"><br><br>
+        <label for="username"> username</label><br><br>
+        <input type="text" placeholder="enter you name" id="username" required pattern="[A-Za-z]{3}" title="only letters minimum 3 character" required><br><br>
+
+
+
+        <label for="add"> address</label>
+        <textarea name="add" placeholder="address" id="add" cols="4" rows="4" required pattern="[A-Z]+" title="uppercase"> </textarea>
+          
+        <button type="submit">submit</button><br><br>
+    </form>
+</body>
+</html>
